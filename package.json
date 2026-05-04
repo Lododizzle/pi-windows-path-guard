@@ -1,6 +1,6 @@
 {
   "name": "pi-windows-path-guard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Prevents Windows-native Pi file tools from silently writing to mangled paths when agents reuse Git Bash/MSYS paths like /c/Users/...",
   "main": "src/index.ts",
   "types": "src/index.ts",
@@ -21,7 +21,9 @@
     "url": "https://github.com/Lododizzle/pi-windows-path-guard"
   },
   "pi": {
-    "extensions": ["./src/index.ts"]
+    "extensions": [
+      "./src/index.ts"
+    ]
   },
   "peerDependencies": {
     "@mariozechner/pi-coding-agent": ">=0.70.0"
